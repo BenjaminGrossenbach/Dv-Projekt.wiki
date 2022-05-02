@@ -1,4 +1,4 @@
-Woche 1 11.04.2022
+11.04.2022
 
 Thema: Schadensmanagement
 
