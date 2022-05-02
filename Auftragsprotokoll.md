@@ -1,4 +1,4 @@
-# Woche1
+# Woche 1
 
 11.04.2022
 
@@ -8,7 +8,7 @@ Die Gruppe verschaffte sich einen Überblick über das Thema des Schadensmanagem
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
-# Woche2
+# Woche 2
 
 25.04.2022
 
@@ -20,7 +20,7 @@ Diskussion über den Aufbau der Datenbank.
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
-# Woche3
+# Woche 3
 
 02.05.2022
 
@@ -30,12 +30,12 @@ Aufbau des [Trello](https://trello.com/b/W4c1Nn9F/dv-projektepsilon).
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
-# Woche4
+# Woche 4
 
-# Woche5
+# Woche 5
 
-# Woche6
+# Woche 6
 
-# Woche7
+# Woche 7
 
-# Woche8
+# Woche 8
