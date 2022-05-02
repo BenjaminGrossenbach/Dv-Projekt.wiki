@@ -28,6 +28,8 @@ Aufbau des [Trello](https://trello.com/b/W4c1Nn9F/dv-projektepsilon).
 
 Überlegungen wie die Datenbank aufgebaut werden soll wurden angefertigt.
 
+Überarbeitung der Ergebnisse der letzten Woche.
+
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 4
