@@ -1,3 +1,3 @@
 Welcome to the Dv-Projekt wiki!
 
-Diese Wiki ist nur ein Protokolllogbuch
+Diese Wiki ist nur ein Auftragsprotokoll.
