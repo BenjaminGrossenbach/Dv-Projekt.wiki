@@ -20,4 +20,22 @@ Diskussion über den Aufbau der Datenbank.
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
-# [Woche3](https://github.com/BenjaminGrossenbach/Dv-Projekt/wiki/Woche3)
+# Woche3
+
+02.05.2022
+
+Aufbau des [Trello](https://trello.com/b/W4c1Nn9F/dv-projektepsilon).
+
+Überlegungen wie die Datenbank aufgebaut werden soll wurden angefertigt.
+
+Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
+
+# Woche4
+
+# Woche5
+
+# Woche6
+
+# Woche7
+
+# Woche8
