@@ -42,6 +42,7 @@ Erarbeitung der IT-Struktur: <br>
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders  <br>
 Abwesende Teilnehmer: Benjamin Großenbach (krank)
+![grafik](https://user-images.githubusercontent.com/104756015/167383037-d8d096f7-241f-4074-a5d8-25e294e5199f.png)
 
 
 # Woche 5
