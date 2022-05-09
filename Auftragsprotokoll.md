@@ -34,6 +34,11 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 4
 
+09.05.2022
+
+Anwesende Teilnehmer: Phil Breznikar, Andre Enders
+Abwesende Teilnehmer: Benjamin Großenbach (krank)
+
 # Woche 5
 
 # Woche 6
