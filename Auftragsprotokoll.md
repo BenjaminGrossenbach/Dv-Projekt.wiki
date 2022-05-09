@@ -36,11 +36,11 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 09.05.2022
 
-Erarbeitung der IT-Struktur:
--Web Code
+Erarbeitung der IT-Struktur: <br>
+-Web Code   <br>
 -Datenbank Verbindung von der Webseite
 
-Anwesende Teilnehmer: Phil Breznikar, Andre Enders
+Anwesende Teilnehmer: Phil Breznikar, Andre Enders  <br>
 Abwesende Teilnehmer: Benjamin Großenbach (krank)
 
 # Woche 5
