@@ -52,6 +52,8 @@ Abwesende Teilnehmer: Benjamin Großenbach (krank)
 
 Aufbau der Datenbank
 
+Weiterarbeiten am Web-Code
+
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 6
