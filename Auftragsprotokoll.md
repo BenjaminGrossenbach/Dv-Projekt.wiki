@@ -54,6 +54,8 @@ Aufbau der Datenbank
 
 Weiterarbeiten am Web-Code
 
+Erschaffung eines Logos
+
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 6
