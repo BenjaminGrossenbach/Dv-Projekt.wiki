@@ -48,6 +48,12 @@ Abwesende Teilnehmer: Benjamin Großenbach (krank)
 
 # Woche 5
 
+16.05.2022
+
+Aufbau der Datenbank
+
+Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
+
 # Woche 6
 
 # Woche 7
