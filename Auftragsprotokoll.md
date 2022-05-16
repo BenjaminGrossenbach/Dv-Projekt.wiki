@@ -56,6 +56,8 @@ Weiterarbeiten am Web-Code
 
 Erschaffung eines Logos
 
+![Logo](https://user-images.githubusercontent.com/104756015/168554310-f00ee2e9-7333-4989-92ce-6737e6933a99.png)
+
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 6
