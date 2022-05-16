@@ -54,6 +54,8 @@ Aufbau der Datenbank
 
 Weiterarbeiten am Web-Code
 
+Überarbeitung des [Mock-Up](https://claritee.io/view/5825/6211/27740/db8270d4-679a-47ce-b061-cba98a50f38f)
+
 Erschaffung eines Logos
 
 ![Logo](https://user-images.githubusercontent.com/104756015/168554310-f00ee2e9-7333-4989-92ce-6737e6933a99.png)
