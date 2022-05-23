@@ -54,7 +54,7 @@ Aufbau der Datenbank
 
 Weiterarbeiten am Web-Code
 
-Überarbeitung des [Mock-Up](https://claritee.io/view/5825/6211/27740/db8270d4-679a-47ce-b061-cba98a50f38f)
+Überarbeitung des [Mock-Up][(https://claritee.io/view/5825/6211/27740/db8270d4-679a-47ce-b061-cba98a50f38f)](https://claritee.io/public-view/tqvFpUZ6IcmDuIi8PQl%2fxw%3d%3d/27740/db8270d4-679a-47ce-b061-cba98a50f38f)
 
 Erschaffung eines Logos
 
