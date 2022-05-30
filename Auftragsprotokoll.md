@@ -67,6 +67,7 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 23.05.2022
 
 Weitere Programmierungen an der Website
+Update der Schadensliste
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
