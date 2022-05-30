@@ -69,6 +69,15 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 Weitere Programmierungen an der Website
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
+
 # Woche 7
+
+30.05.2022
+
+Risikoreporting
+
+Weitere Programmierungen an der Website
+
+Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 8
