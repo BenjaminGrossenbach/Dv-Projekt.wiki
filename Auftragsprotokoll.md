@@ -64,6 +64,11 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 6
 
+23.05.2022
+
+Weitere Programmierungen an der Website
+
+Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 # Woche 7
 
 # Woche 8
