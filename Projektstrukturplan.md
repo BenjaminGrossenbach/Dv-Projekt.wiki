@@ -1,3 +1,4 @@
 https://miro.com/app/board/uXjVOrUspCg=/?share_link_id=772991496159
 
-https://miro.com/welcomeonboard/ajdpWEVhbTVKcEd5ZWZyZUQycVJaeGh2Mzl3TTFwa1JIa29CM29kdElLQlp2QVNQSGowa2lVZVBlbzBac2RlWHwzNDU4NzY0NTI4MDEwNDIxNjUy?share_link_id=795585079623
+[Projektstrukturplan.pdf](https://github.com/BenjaminGrossenbach/Dv-Projekt/files/8958662/Projektstrukturplan.pdf)
+
