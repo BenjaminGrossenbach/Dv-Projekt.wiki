@@ -102,10 +102,6 @@ Use Case erstellen
 Finale arbeiten an der Programmierung
 
 
-
-20.06.2022
-
-
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 # Woche 10
