@@ -109,4 +109,5 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 27.06.2022
 
 Abschlusspräsentation vorstellen
+
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
