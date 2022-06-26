@@ -86,8 +86,9 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 13.06.2022
 
-Kostenreporting erstellen
+Kostenreporting erstellen <br>
 
+Weitere Programmierungen an der Website
 
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
