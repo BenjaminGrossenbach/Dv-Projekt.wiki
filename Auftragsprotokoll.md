@@ -93,7 +93,7 @@ Kostenreporting erstellen
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 
-Abschlusspräsentation erstellen
+Abschlusspräsentation erstellen <br>
 Use Case erstellen
 
 Finale arbeiten an der Programmierung
