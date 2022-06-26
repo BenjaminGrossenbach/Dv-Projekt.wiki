@@ -92,14 +92,16 @@ Weitere Programmierungen an der Website
 
 
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
+# Woche 9
 
+20.06.2022
 
 Abschlusspräsentation erstellen <br>
 Use Case erstellen
 
 Finale arbeiten an der Programmierung
 
-# Woche 9
+
 
 20.06.2022
 
