@@ -76,7 +76,7 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 30.05.2022
 
-Risikoreporting
+Risikoreporting erstellen
 
 Weitere Programmierungen an der Website
 
@@ -86,7 +86,17 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 13.06.2022
 
+Kostenreporting erstellen
+
+
+
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
+
+
+Abschlusspräsentation erstellen
+Use Case erstellen
+
+Finale arbeiten an der Programmierung
 
 # Woche 9
 
@@ -99,4 +109,5 @@ Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
 
 27.06.2022
 
+Abschlusspräsentation vorstellen
 Anwesende Teilnehmer: Phil Breznikar, Andre Enders, Benjamin Großenbach
